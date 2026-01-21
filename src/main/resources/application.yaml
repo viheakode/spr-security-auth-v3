@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: spring-security-v3
+  datasource:
+    url: jdbc:postgresql://localhost:5432/spr_security
+    username: postgres
+    password: 1
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
